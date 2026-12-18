@@ -1,4 +1,4 @@
-﻿# Moda Store - Full Stack Clothing E-commerce
+﻿# Moda Store - Full Stack Clothing E-Commerce
 
 Production-ready clothing e-commerce app with React (Vite), PHP MVC API, and MySQL.
 
