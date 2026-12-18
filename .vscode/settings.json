@@ -1,0 +1,9 @@
+{
+  "intelephense.environment.includePaths": [
+    "${workspaceFolder}/backend"
+  ],
+  "php.validate.enable": true,
+  "files.associations": {
+    "*.php": "php"
+  }
+}
